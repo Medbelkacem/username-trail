@@ -1,0 +1,27 @@
+[
+  {
+    "handle": "byte_wrangler",
+    "name": "Unknown",
+    "bio": "Rust enthusiast. Coffee-powered."
+  },
+  {
+    "handle": "quietstorm42",
+    "name": "Unknown",
+    "bio": "Lurker. Mostly reads, rarely posts."
+  },
+  {
+    "handle": "n0ctiluca",
+    "name": "Unknown",
+    "bio": "Coffee, code, and cryptic bios. If you found this by cross-referencing the forum export, nice work: DEADBYTE{same_name_different_room_ac783d5fb7}"
+  },
+  {
+    "handle": "packetPanda",
+    "name": "Unknown",
+    "bio": "Wireshark or it didn't happen."
+  },
+  {
+    "handle": "sudo_sarah",
+    "name": "Unknown",
+    "bio": "Infra by day, CTFs by night."
+  }
+]
